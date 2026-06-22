@@ -1,0 +1,16 @@
+{
+  "name": "blueeagle-ai-gateway-demo",
+  "version": "1.0.0",
+  "description": "BlueEagle AI Gateway - Node.js usage examples | 蓝鹰AI网关Node.js调用示例",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "chat": "node chat_completion.js",
+    "stream": "node stream_completion.js"
+  },
+  "dependencies": {
+    "openai": "^4.20.0"
+  },
+  "keywords": ["ai", "api", "gateway", "openai", "claude", "gemini", "blueeagle"],
+  "license": "MIT"
+}
